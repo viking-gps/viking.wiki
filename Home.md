@@ -6,9 +6,6 @@ Thus I don't recommend creating any derivative works based on these branches (ot
 it's better to base work from SF master.
 
 
-Note I've created an experimental branch for Geotagging Images.
-ATM I've decided to make it *on* by default and thus creates a new dependency on libexif
+A pre-lease of the next Viking issue is made in the viking-1.3.2 branch
 
-* For building this means package 'libexif-dev' or similar needs installing on the system.
-
-However it can be disabled via the configure '--disable-geotag' option.
+It will shortly be tagged, help PDF regenerated, bundled and uploaded to master SourceForge site.
